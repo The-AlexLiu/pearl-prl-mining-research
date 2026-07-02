@@ -1,0 +1,15 @@
+step,path,fee_or_cost,status,notes
+Sell PRL to USDT,SafeTrade PRL/USDT,~0.1%,needs realtime confirmation,Maker/taker fee search result; confirm on SafeTrade before trading.
+Sell PRL to USDT,Slippage,0.5%-2% small size / 5%+ large size,estimate,Depends on order book depth and order size.
+Withdraw USDT,SafeTrade to exchange,Unknown,needs realtime confirmation,Network-specific withdrawal fee shown on SafeTrade withdrawal page.
+Deposit USDT,Receiving exchange,Usually 0,platform dependent,Withdrawal/network fee is usually paid by sender.
+Sell USDT to fiat,Regulated exchange,Platform trading fee or spread,platform dependent,Simple sell can be more expensive than pro order book.
+Withdraw USD,Kraken ACH,Free,US eligible only,0-2 business days per Kraken support.
+Withdraw USD,Kraken FedWire,4 USD,US eligible only,0-1 business days per Kraken support.
+Withdraw USD,Kraken SWIFT,13 USD,availability dependent,Worldwide listed by Kraken; bank and account region must be eligible.
+Withdraw USD,Coinbase Exchange ACH,Free,US eligible only,Coinbase says no ACH fee; timing 3-5 business days.
+Instant card cashout,Coinbase,1.5% US / up to 2% UK-EU historical,eligible users/cards only,Requires eligible verified payment method.
+Instant card withdrawal,Binance Visa Fast Funds,1%,eligible countries/cards only,Minimum 10 EUR per Binance help page.
+Receive foreign remittance,China Merchants Bank incoming,No CMB incoming fee,bank review applies,Intermediary fees and branch no-exchange fees may apply.
+Settle FX to CNY,China Merchants Bank,FX spread,bank review applies,Convenience quota commonly equivalent to USD 50000 per year.
+P2P/OTC to CMB RMB,Mainland bank card,Hidden risk high,not recommended,Freeze card/AML/source-of-funds risk; not treated as a compliant low-risk path.

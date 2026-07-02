@@ -5,6 +5,7 @@
 - PEARL 为什么在 2026 年 5 月下旬出现短期挖矿套利窗口
 - PoW、PoUW、PRL、矿池、难度、滑点等基础概念
 - 从 GPU 挖矿到卖币、再到法币出金的完整链路
+- 只有招商银行卡或 VISA 卡时的出金路径与风险
 - 5 月下旬使用 RTX 4090 云 GPU 的成本和利润估算方法
 - 以后如何监控类似机会
 
@@ -44,8 +45,10 @@ PEARL 的赚钱机会不是因为它一定有长期价值，而是短时间内�
 .
 ├── README.md
 ├── data
+│   ├── cashout_fee_matrix.csv
 │   └── prl_4090_late_may_model.csv
 ├── docs
+│   ├── cashout-cmb-visa.md
 │   ├── glossary.md
 │   ├── mining-process.md
 │   ├── opportunity-watchlist.md
@@ -91,7 +94,7 @@ python3 scripts/estimate_profit.py --capital-rmb 100000 --days 14 --rent-usdt-ho
 
 1. 先读 [术语解释](docs/glossary.md)。
 2. 再看 [挖矿完整流程](docs/mining-process.md)。
-3. 用 [机会监控清单](docs/opportunity-watchlist.md) 判断以后是否有类似窗口。
-4. 用 `scripts/estimate_profit.py` 按自己的租卡价格、币价、滑点做复算。
-5. 所有历史判断都需要结合 [资料来源](docs/sources.md) 重新核实。
-
+3. 如果关心出金，读 [招商银行卡 / VISA 卡出金路径](docs/cashout-cmb-visa.md)。
+4. 用 [机会监控清单](docs/opportunity-watchlist.md) 判断以后是否有类似窗口。
+5. 用 `scripts/estimate_profit.py` 按自己的租卡价格、币价、滑点做复算。
+6. 所有历史判断都需要结合 [资料来源](docs/sources.md) 重新核实。

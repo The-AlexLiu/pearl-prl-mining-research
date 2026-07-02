@@ -38,5 +38,11 @@
 
 - Kraken USD 提现费率：https://support.kraken.com/articles/360000423043-cash-withdrawal-options-fees-minimums-and-processing-times-
 - Coinbase ACH 提现：https://help.coinbase.com/en/exchange/funding/withdrawing-with-ach
+- Coinbase Instant Cashout：https://help.coinbase.com/en/coinbase/getting-started/add-a-payment-method/instant-cashout
+- Binance 即时卡提现说明：https://www.binance.com/en-ZA/support/faq/detail/dde45d14a6eb44d6a0d5c62b83a2430b
+- Visa Direct 说明：https://www.visa.com.tw/pay-with-visa/featured-technologies/visa-direct.html
+- 招商银行境外汇款说明：https://www.cmbchina.com/personal/saving/savingInfo?guid=86652863-3ab6-4061-bf13-1ea4673d5dd0
+- 招商银行境外汇款费用常见问题：https://www.cmbchina.com/personal/CGJR/CGJRInfo?guid=6f371501-f803-4b0f-a3c3-41ddc843377f
+- 国家外汇管理局个人外汇管理细则：https://www.safe.gov.cn/tianjin/2024/0430/2464.html
+- 人民银行等关于虚拟货币交易风险通知：https://www.spp.gov.cn/spp/zdgz/202109/t20210924_530777.shtml
 - IRS Digital Assets：https://www.irs.gov/filing/digital-assets
-
