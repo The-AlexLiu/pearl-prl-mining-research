@@ -1,0 +1,5 @@
+scenario,rent_usdt_per_hour,estimated_value_usdt_per_hour,pool_fee_pct,trading_fee_pct,slippage_pct,days,usdt_cny,capital_rmb,estimated_net_profit_rmb,notes
+optimistic,0.40,0.70,3.0,0.1,1.0,14,7.10,100000,67310,Low rent and low slippage.
+base,0.50,0.70,3.0,0.1,2.0,14,7.10,100000,32532,Base case from late May community model.
+conservative,0.60,0.70,3.0,0.1,3.0,14,7.10,100000,9432,Higher rent and higher slippage.
+breakeven_pressure,0.70,0.70,3.0,0.1,2.0,14,7.10,100000,-5025,Rent near reported breakeven line.
